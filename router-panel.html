@@ -49,7 +49,7 @@
     </div>
     <div id="msg"></div>
     <div class="hint">মেয়াদ: <span id="count">--:--</span> &nbsp;·&nbsp; <a id="openTab" href="#" target="_blank" rel="noopener">আলাদা ট্যাবে খুলুন</a></div>
-    <div class="hint" id="routerLine" style="display:none">রাউটার: <span id="routerIp"></span></div>
+    <div class="hint" id="routerLine" style="display:none">রাউটার: <span id="routerIp"></span><span id="routerSsidWrap" style="display:none"> &nbsp;·&nbsp; WiFi: <span id="routerSsid"></span></span></div>
     <div class="row">
       <button class="btn-red" id="stopBtn" onclick="stopSession()" disabled>সেশন এখনই বন্ধ করুন</button>
     </div>
@@ -81,11 +81,20 @@ function fmt(s) {
   var m = Math.floor(s/60), r = s%60;
   return (m<10?'0':'')+m+':'+(r<10?'0':'')+r;
 }
-// ফোনের ধরা রাউটার IP দেখাও (v1.3.9) — না থাকলে লাইন লুকিয়ে রাখো।
-function showRouter(r) {
+// ফোনের ধরা রাউটার IP + WiFi-র নাম দেখাও (v1.3.9 IP, v1.3.10 SSID) —
+// না থাকলে লাইন লুকিয়ে রাখো। দুই রাউটারের IP একই (192.168.0.1),
+// তাই WiFi-র নামই (TP-Link_10F2) আসল পরিচয়।
+function showRouter(r, ssid) {
   var line = document.getElementById('routerLine');
   if (r) {
     document.getElementById('routerIp').textContent = r;
+    var w = document.getElementById('routerSsidWrap');
+    if (ssid) {
+      document.getElementById('routerSsid').textContent = ssid;
+      w.style.display = 'inline';
+    } else {
+      w.style.display = 'none';
+    }
     line.style.display = 'block';
   } else {
     line.style.display = 'none';
@@ -141,7 +150,7 @@ async function connect() {
     var j = await out.res.json();
     if (!j.active) { msg('কোডটি চালু নেই বা মেয়াদ শেষ — অ্যাপে নতুন কোড বানান।', false); return; }
     secondsLeft = j.secondsLeft || 0;
-    showRouter(j.router);
+    showRouter(j.router, j.ssid);
     document.getElementById('server').value = out.base;
     document.getElementById('rframe').src = out.base + '/r/' + code + '/';
     document.getElementById('openTab').href = out.base + '/r/' + code + '/';
@@ -171,7 +180,7 @@ async function pollStatus() {
       return;
     }
     secondsLeft = j.secondsLeft || secondsLeft;
-    showRouter(j.router);
+    showRouter(j.router, j.ssid);
     setTimeout(pollStatus, 15000);
   } catch (e) { setTimeout(pollStatus, 15000); }
 }
@@ -184,7 +193,7 @@ async function stopSession() {
   } catch (e) {}
   stopTick();
   secondsLeft = 0;
-  showRouter(null);
+  showRouter(null, null);
   document.getElementById('count').textContent = '--:--';
   document.getElementById('frameWrap').classList.remove('on');
   document.getElementById('rframe').src = 'about:blank';
