@@ -153,8 +153,8 @@ async function connect() {
     secondsLeft = j.secondsLeft || 0;
     showRouter(j.router, j.ssid);
     document.getElementById('server').value = out.base;
-    document.getElementById('rframe').src = out.base + '/r/' + code + '/';
-    document.getElementById('openTab').href = out.base + '/r/' + code + '/';
+    document.getElementById('rframe').src = out.base + '/t/' + code + '/';
+    document.getElementById('openTab').href = out.base + '/t/' + code + '/';
     document.getElementById('frameWrap').classList.add('on');
     document.getElementById('stopBtn').disabled = false;
     document.getElementById('connectBtn').disabled = true;
