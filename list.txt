@@ -1,17 +1,15 @@
 সিঙ্গাপুর (ফ্রি)|https://raw.githubusercontent.com/bdonlineincome90-spec/sumon-vpn/main/singapore.conf
-সিঙ্গাপুর ২ (ফ্রি)|https://raw.githubusercontent.com/bdonlineincome90-spec/sumon-vpn/main/singapore2.conf
 জাপান (ফ্রি)|https://raw.githubusercontent.com/bdonlineincome90-spec/sumon-vpn/main/japan.conf
+জাপান ২ (ফ্রি)|https://raw.githubusercontent.com/bdonlineincome90-spec/sumon-vpn/main/japan2.conf
 নেদারল্যান্ডস (ফ্রি)|https://raw.githubusercontent.com/bdonlineincome90-spec/sumon-vpn/main/netherlands.conf
+নেদারল্যান্ডস ২ (ফ্রি)|https://raw.githubusercontent.com/bdonlineincome90-spec/sumon-vpn/main/netherlands2.conf
 আমেরিকা (ফ্রি)|https://raw.githubusercontent.com/bdonlineincome90-spec/sumon-vpn/main/america.conf
 আমেরিকা ২ (ফ্রি)|https://raw.githubusercontent.com/bdonlineincome90-spec/sumon-vpn/main/america2.conf
 কানাডা (ফ্রি)|https://raw.githubusercontent.com/bdonlineincome90-spec/sumon-vpn/main/canada.conf
+কানাডা ২ (ফ্রি)|https://raw.githubusercontent.com/bdonlineincome90-spec/sumon-vpn/main/canada2.conf
 সুইজারল্যান্ড (ফ্রি)|https://raw.githubusercontent.com/bdonlineincome90-spec/sumon-vpn/main/switzerland.conf
+সুইজারল্যান্ড ২ (ফ্রি)|https://raw.githubusercontent.com/bdonlineincome90-spec/sumon-vpn/main/switzerland2.conf
 মেক্সিকো (ফ্রি)|https://raw.githubusercontent.com/bdonlineincome90-spec/sumon-vpn/main/mexico.conf
 নরওয়ে (ফ্রি)|https://raw.githubusercontent.com/bdonlineincome90-spec/sumon-vpn/main/norway.conf
-পোল্যান্ড (ফ্রি)|https://raw.githubusercontent.com/bdonlineincome90-spec/sumon-vpn/main/poland.conf
 রোমানিয়া (ফ্রি)|https://raw.githubusercontent.com/bdonlineincome90-spec/sumon-vpn/main/romania.conf
-ক্যালিফোর্নিয়া (ফ্রি)|https://raw.githubusercontent.com/bdonlineincome90-spec/sumon-vpn/main/california.conf
-ক্যালিফোর্নিয়া ২ (ফ্রি)|https://raw.githubusercontent.com/bdonlineincome90-spec/sumon-vpn/main/california2.conf
-কানাডা ২ (ফ্রি)|https://raw.githubusercontent.com/bdonlineincome90-spec/sumon-vpn/main/canada2.conf
 কানাডা ৩ (ফ্রি)|https://raw.githubusercontent.com/bdonlineincome90-spec/sumon-vpn/main/canada3.conf
-কানাডা ৪ (ফ্রি)|https://raw.githubusercontent.com/bdonlineincome90-spec/sumon-vpn/main/canada4.conf
